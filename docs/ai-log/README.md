@@ -36,3 +36,4 @@ What remains to be done or discussed.
 |---|---|---|---|
 | 01 | 2026-11-23 | Sebastiano Druda | [Assignment analysis and repository setup](2026-11-23-sebastiano-brainstorming-and-setup.md) |
 | 02 | 2026-11-23 | Sebastiano Druda | [Repository structure and workflow](2026-11-23-sebastiano-repository-structure.md) |
+| 03 | 2026-12-17 | Sebastiano Druda | [Work split, issues and project board](2026-12-17-sebastiano-work-split.md) |
